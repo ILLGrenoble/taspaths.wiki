@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/ILLGrenoble/taspaths/wiki).
+[Back to Contents](Home).
 
 ## Pathfinding Workflow
 Steps to try out the pathfinding functionality:
