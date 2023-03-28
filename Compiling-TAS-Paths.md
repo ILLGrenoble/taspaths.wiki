@@ -35,3 +35,19 @@ Because *TAS-Paths* uses the still relatively new C++20 standard, there may be c
 - In case of *Boost* compilation errors, e.g. if *Boost's* auto_buffer.hpp complains that std::allocator<...>::pointer is missing (which was removed in C++20),
   get and compile the latest version directly [from its source](http://www.boost.org).
   This C++20 compatibility issue was solved [in early 2020](https://github.com/boostorg/signals2/commit/15fcf213563718d2378b6b83a1614680a4fa8cec).
+
+## External Dependencies
+|Library     |URL                                        |License URL                                                               |
+|------------|-------------------------------------------|--------------------------------------------------------------------------|
+|Boost       |http://www.boost.org                       |http://www.boost.org/LICENSE_1_0.txt                                      |
+|CGAL        |https://www.cgal.org                       |https://github.com/CGAL/cgal/blob/master/Installation/LICENSE             |
+|Qt          |https://www.qt.io                          |https://github.com/qt/qt5/blob/dev/LICENSE.QT-LICENSE-AGREEMENT           |
+|QCustomPlot |https://www.qcustomplot.com                |https://gitlab.com/DerManu/QCustomPlot/-/raw/master/GPL.txt               |
+|Lapack(e)   |https://www.netlib.org/lapack/lapacke.html |http://www.netlib.org/lapack/LICENSE.txt                                  |
+|QHull       |http://www.qhull.org                       |https://github.com/qhull/qhull/blob/master/COPYING.txt                    |
+|SWIG        |http://www.swig.org                        |https://github.com/swig/swig/blob/master/LICENSE                          |
+|Python      |https://www.python.org                     |https://github.com/python/cpython/blob/main/Doc/license.rst               |
+|Numpy       |https://numpy.org                          |https://github.com/numpy/numpy/blob/main/LICENSE.txt                      |
+|Scipy       |https://www.scipy.org                      |https://github.com/scipy/scipy/blob/master/LICENSE.txt                    |
+|Matplotlib  |https://matplotlib.org                     |https://github.com/matplotlib/matplotlib/blob/master/LICENSE/LICENSE      |
+|tlibs       |https://doi.org/10.5281/zenodo.5717779     |https://code.ill.fr/scientific-software/takin/tlibs2/-/raw/master/LICENSE |
