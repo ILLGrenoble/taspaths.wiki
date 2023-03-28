@@ -5,3 +5,11 @@ Steps to try out the pathfinding functionality:
 - Click the "Update Path Mesh" button in the configuration space dialog to compute the roadmap corresponding to the current instrument and wall configuration.
 - Click the "Move Current Position" and "Move Target Position" radio buttons and click in the configuration space plot to set and move the start and target positions, respectively. 
 - A path from the start to the target position is calculated. It can be directly traced by clicking the "Go" button in the main window's "Path Properties" dock window.
+
+## Demonstration Videos
+Basic tutorial videos are available here:
+- [Basic pathfinding workflow](https://youtu.be/xs2BLuppQPQ).
+- [Visualising the instrument's angular configuration space](https://youtu.be/WPUCVzMDKDc).
+
+First instrumental test at the [MIRA spectrometer](https://doi.org/10.1016/j.nima.2017.09.063):
+- [Moving the instrument around an obstacle](https://youtu.be/F0SAQp00he4).
