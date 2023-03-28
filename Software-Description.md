@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/ILLGrenoble/taspaths/wiki).
+[Back to Contents](Home).
 
 ## Main Window Overview
 The main window is divided into several parts, which are each described in the following sub-sections.
