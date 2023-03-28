@@ -22,3 +22,8 @@
 - Build *TAS-Paths* using: `./setup/release_build.sh`.
 - Optionally create a package using `./setup/osx/mk.sh`.
 - The application can be started via `./build/taspaths`.
+
+<!--
+### For *MinGW* using *Fedora*
+- Install all required software for building: `dnf install mingw64-gcc mingw64-gcc-c++ mingw64-boost mingw64-qt5-qtbase-devel mingw64-qt5-qtsvg mingw64-python3`.
+-->
