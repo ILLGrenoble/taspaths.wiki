@@ -1,4 +1,4 @@
-[Back to Contents](https://github.com/ILLGrenoble/taspaths/wiki).
+[Back to Contents](Home).
 
 ## Building On *GNU/Linux*
 - Install all required software for building (see list of external dependencies below):
