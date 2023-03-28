@@ -1,3 +1,5 @@
+[Back to Contents](https://github.com/ILLGrenoble/taspaths/wiki).
+
 ## Pathfinding Workflow
 Steps to try out the pathfinding functionality:
 - Add new walls or obstacles to the scene by selecting "Geometry" -> "Add Wall" / "Add Pillar" from the menu.
