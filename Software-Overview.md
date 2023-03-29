@@ -1,6 +1,6 @@
 [Back to Contents](Home).
 
-## Main Window Overview
+## Main Window
 The main window is divided into several parts, which are each described in the following sub-sections.
 
 
