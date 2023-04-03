@@ -27,7 +27,7 @@
 - Optionally create a package using `./setup/osx/mk.sh`.
 - The application can be started via `./build/taspaths`.
 
-### For *MinGW* using *Fedora* (experimental)
+## For *MinGW* using *Fedora* (experimental)
 - Install all required software for building: `dnf install mingw64-gcc mingw64-gcc-c++ mingw64-boost mingw64-qt5-qtbase-devel mingw64-qt5-qtsvg mingw64-python3`.
 - Clone the source repository: `git clone https://code.ill.fr/scientific-software/takin/paths`.
 - Go to the repository's root directory: `cd paths`.
