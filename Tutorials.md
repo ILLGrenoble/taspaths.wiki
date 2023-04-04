@@ -9,6 +9,7 @@ Steps to try out the pathfinding functionality:
 - Click the "Move Current Position" and "Move Target Position" radio buttons and click in the configuration space plot to set and move the start and target positions, respectively. 
 - A path from the start to the target position is calculated. It can be directly traced by clicking the "Go" button in the main window's "Path Properties" dock window.
 
+
 ## Demonstration Videos
 Basic tutorial videos are available here:
 - [Basic pathfinding workflow](https://youtu.be/xs2BLuppQPQ).
@@ -16,3 +17,8 @@ Basic tutorial videos are available here:
 
 First instrumental test at the [MIRA spectrometer](https://doi.org/10.1016/j.nima.2017.09.063):
 - [Moving the instrument around an obstacle](https://youtu.be/F0SAQp00he4).
+
+
+## Scripting
+An example for scripting *TAS-Paths* using *Python* can be found [here](https://github.com/ILLGrenoble/taspaths/blob/master/tests/workflow.py).  
+To start the script, [download](https://raw.githubusercontent.com/ILLGrenoble/taspaths/master/tests/workflow.py) and run it using `python3 workflow.py`.
