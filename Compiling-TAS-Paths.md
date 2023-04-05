@@ -18,6 +18,7 @@
 ## Building On *Mac*
 - Install the [*Homebrew*](https://brew.sh) package manager.
 - Install all required software for building: `brew install git wget gcc cmake boost boost-python3 qt@5 cgal qhull swig python`.
+- Ensure that the correct version 5 of *Qt* is linked: `brew link --overwrite qt@5`.
 - Clone the source repository: `git clone https://github.com/ILLGrenoble/taspaths`.
 - Go to the repository's root directory: `cd taspaths`.
 - Get the external dependencies: `./setup/get_libs.sh`.
