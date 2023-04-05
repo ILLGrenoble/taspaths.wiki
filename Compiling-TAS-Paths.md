@@ -36,7 +36,7 @@
 - Rebuild the latest versions of libraries with possible C++20 issues (see below): `./setup/rebuild_libs.sh mingw`.
 - Get the external licenses (for a release package): `./setup/get_3rdparty_licenses.sh`.
 - Build *TAS-Paths* using: `./setup/release_build.sh mingw`.
-- Optionally create a package on *Ubuntu* using `./setup/mingw/mk.sh`.
+- Optionally create an archive using `./setup/mingw/mk.sh`.
 
 ## Possible Compile Errors
 Because *TAS-Paths* uses the still relatively new C++20 standard, there may be compatibility issues with older versions of some libraries.
