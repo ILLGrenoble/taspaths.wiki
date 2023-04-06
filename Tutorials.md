@@ -22,4 +22,4 @@ First instrumental test at the [MIRA spectrometer](https://doi.org/10.1016/j.nim
 ## Scripting
 Examples for scripting *TAS-Paths* using *Python* can be found [here](https://github.com/ILLGrenoble/taspaths/tree/master/script_tests).  
 To start one of the scripts, [download](https://raw.githubusercontent.com/ILLGrenoble/taspaths/master/script_tests/workflow.py) and run it using `python3 workflow.py`.  
-Note that *TAS-Paths'* *Python* package must be installed for scripting to work.
+Note that *TAS-Paths'* *Python* package must be installed for scripting to work (which, by default, is the case for the *Ubuntu* builds, but not for the *Mac* version).
