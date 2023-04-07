@@ -1,5 +1,10 @@
 [Back to Contents](Home).
 
+
+*TAS-Paths* is a system to find safe paths for moving triple-axis spectrometers from one set of crystal coordinates (or direct axis angles) to another.
+It can be controlled by either a GUI or by scripting, here we describe the GUI.
+
+
 ## Main Window
 The main window is divided into several parts, which are each described in the following sub-sections.
 
