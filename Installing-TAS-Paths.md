@@ -8,5 +8,5 @@
 - The software can be [downloaded from the App Store](https://apps.apple.com/app/id1594199491).
 
 ## On *Windows* (experimental)
-- The preferred way to install *TAS-Paths* on *Windows* is to use the *Ubuntu* version (see above) in *Windows'* [subsystem for *Linux*](https://ubuntu.com/wsl).
+- The preferred way to install *TAS-Paths* on *Windows* is to use the *Ubuntu* version (see above) in [*Windows'* subsystem for *Linux* (WSL)](https://ubuntu.com/wsl).
 - While it is possible to [build a native *Windows* version](Compiling-TAS-Paths) using *MinGW*, the result is currently not fast or stable enough.
