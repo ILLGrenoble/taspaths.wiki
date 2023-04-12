@@ -17,7 +17,7 @@ The central part of the user interface is occupied by the three-dimensional inst
 Information about the current configuration is visible in the tool panels, which are located to both sides of the instrument viewer. Launching the calculations is also done from here.
 
 #### Instrument Properties
-The *instrument properties* panel shows the current angles of the three axes of the instrument including the sample angles. Each axis contains a pair of angles, namely the *crystal angles* and the *scattering angles*. The former are the internal rotations of the monochromator, sample, and analyser crystals, the latter ones are the rotations of the corresponding outgoing axis. For the monochromator and analyser the scattering angle is just twice the respective crystal angle.
+The *instrument properties* panel shows the current angles of the three axes of the instrument including the sample angles. Each axis contains a pair of angles, namely the *crystal angles* and the *scattering angles*. The former are the internal rotations of the monochromator, sample, and analyser crystals, the latter ones are the rotations of the corresponding outgoing axes. For the monochromator and analyser the scattering angle is just twice the respective crystal angle.
 The *scattering senses* check boxes determine if the corresponding axis angles are rotated in the counterclockwise or the clockwise sense.
 
 #### Sample Crystal
