@@ -39,11 +39,11 @@ The camera for the instrument viewer can be configured here. For example, perspe
 
 
 ## Angular Configuration Space Window
-From the main window, the angular configuration space dialog can be opened by selection "Calculation" -> "Angular Configuration Space..." from the menu. Here, allowed and disallowed instrumental angles are displayed together with the roadmap and the current path.
+From the main window, the angular configuration space dialog can be opened by selecting "Calculation" -> "Angular Configuration Space..." in the menu. Here, allowed (blue shading shading) and disallowed (red shading) instrumental angles are displayed together with the roadmap (lines) and the current path (yellow line).
 
 Paths can also directly recalculated from this dialog, by simply placing new start and target positions. This is done by clicking *Move Current Position* or *Move Target Position* at the bottom of the window and clicking anywhere in the plot.
 
 
 
 ## Object Browser Window
-The object browser shows a hierarchical representation of the objects in instrument space and allows to edit their properties. It is accessed using "Geometry" -> "Object Browser..." from the main menu.
+The object browser shows a hierarchical representation of the geometrical objects in instrument space (e.g. obstacles) and allows to edit their properties. It is accessed using "Geometry" -> "Object Browser..." from the main menu.
