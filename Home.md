@@ -13,5 +13,5 @@ It finds safe paths for moving the spectrometer from one set of coordinates to a
 2. [Software Overview](Software-Overview)
 3. [Tutorials](Tutorials)
 4. Links
-   - [Repository](https://github.com/ILLGrenoble/taspaths)
+   - [Code Repository](https://github.com/ILLGrenoble/taspaths)
    - [TAS-Paths' Website](http://www.ill.eu/tas-paths)
