@@ -1,7 +1,7 @@
 [Back to Contents](Home).
 
 ## Building On *GNU/Linux*
-- Install all required software for building (see list of external dependencies below):
+- Install all required software for building (see [list of external dependencies](External-Dependencies):
   - On [*Ubuntu*](https://ubuntu.com): `sudo apt install git wget build-essential cmake libboost-all-dev qtbase5-dev libqt5svg5-dev libcgal-dev libqhull-dev libqcustomplot-dev swig libpython3-dev`.
   - On [*Fedora*](https://getfedora.org): `sudo dnf install git wget gcc cmake boost-devel qt5-qtbase-devel qt5-qtsvg-devel CGAL-devel qhull-devel qcustomplot-qt5-devel swig python3-devel`.
 - Only for *Ubuntu 20.04* or lower:
