@@ -1,5 +1,7 @@
 Welcome to the *TAS-Paths* documentation!
 
+<img src="https://raw.githubusercontent.com/ILLGrenoble/taspaths/master/res/taspaths.svg" width="10%" height="10%" alt="">
+
 *TAS-Paths* is a motion planning software for triple-axis spectrometers.
 It finds safe paths for moving the spectrometer from one set of coordinates to another.
 
