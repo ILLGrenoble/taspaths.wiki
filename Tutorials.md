@@ -1,5 +1,8 @@
 [Back to Contents](Home).
 
+This section describes a typical workflow together with demo videos.
+
+
 ## Pathfinding Workflow
 Steps to try out the pathfinding functionality:
 - Add new walls or obstacles to the scene by selecting "Geometry" -> "Add Wall" / "Add Pillar" from the menu.
