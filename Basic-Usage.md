@@ -29,3 +29,5 @@ Every time the geometry changes, for example if an obstacle is added or moved, t
 Once a valid road map is available, the calculation of the optimal path from the start to the target positions is automatically done. It can be visualised in the [instrument viewer](Software-Overview) by clicking the play button in the "Path Tracker" panel.
 
 A plot of the angular configuration space comprising the allowed and forbidden positions as well as the road map and the calculated path can be accessed by selecting "Calculation" -> "Angular Configuration Space..." from the menu.
+
+The vertices of the calculated path can be exported to various formats via "File" -> "Export Path".
