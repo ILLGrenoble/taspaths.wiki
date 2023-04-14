@@ -1,5 +1,7 @@
 [Back to Contents](Home).
 
+Typical tasks for using *TAS-Paths* are described here.
+
 
 ## Setting up Crystal Coordinates
 To set up the transformation from crystal to lab coordinates, enter the crystal's lattice constants and angles in the "Sample Crystal" -> "Lattice" tool panel. The scattering plane accessible to the instrument is set up by entering any two vectors spanning it in the corresponding panel.
