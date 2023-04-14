@@ -10,8 +10,9 @@ It finds safe paths for moving the spectrometer from one set of coordinates to a
    - [Installing TAS-Paths](Installing-TAS-Paths)
    - [Compiling TAS-Paths](Compiling-TAS-Paths)
    - [List of External Dependencies](External-Dependencies)
-2. [Software Overview](Software-Overview)
-3. [Tutorials](Tutorials)
-4. Links
+2. [Basic Usage](Basic-Usage)
+3. [Software Overview](Software-Overview)
+4. [Tutorials](Tutorials)
+5. Links
    - [Code Repository](https://github.com/ILLGrenoble/taspaths)
    - [TAS-Paths' Website](http://www.ill.eu/tas-paths)
