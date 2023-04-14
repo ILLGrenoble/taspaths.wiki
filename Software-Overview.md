@@ -10,7 +10,10 @@ The main window is divided into several parts, which are each described in the f
 
 
 ### Instrument Viewer
-The central part of the user interface is occupied by the three-dimensional instrument viewer. The instrument viewer shows the current position of the instrument as well as of obstacles placed in the instrument space. All components can be moved by dragging and dropping via the mouse. Right-clicking on any element in the 3-d view allows to change its properties.
+The central part of the user interface is occupied by the three-dimensional instrument viewer. The instrument viewer shows the current position of the instrument as well as of obstacles placed in the instrument space. 
+The view can be zoomed by using the mouse wheel and rotated by holding the right mouse button.
+
+All components in the view can be moved by dragging and dropping via the mouse. Right-clicking on any element in the 3-d view allows to change its properties.
 
 
 ### Tool Panels
