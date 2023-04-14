@@ -12,13 +12,13 @@ Note that if no sample crystal is used and all instrument motion planning is to 
 
 
 ## Setting up Start and Target Positions
-The start and the target instrument configurations can either be set up using crystal coordinates (see above), or by directly entering the desired instrument angles. Instrument angles can be specified either graphically by dragging and dropping an axis of the triple-axis spectrometer in the 3-d [instrument viewer](Software-Overview) or by editing the angles in the "Instrument Properties" tool panel.
+The start and the target instrument positions can either be set up using crystal coordinates (see above), or by directly entering the desired instrument angles. Instrument angles can be specified either graphically by dragging and dropping an axis of the triple-axis spectrometer in the 3-d [instrument viewer](Software-Overview) or by editing the angles in the "Instrument Properties" tool panel.
 
 The start position is always identical to the current instrument position. The target position can be set by clicking "Set Current Angles as Target" (when directly using the angles) or by clicking "Set as Target Angles" when using crystal coordinates.
 
 
 ## Adding and Editing Obstacles
-Obstacles are placed in instrument space by selecting "Geometry" -> "Add Pillar"/"Add Wall" from the main menu. An object with default properties will be placed. It can be moved by drag-and-drop. Properties like the radius in case of a pillar can be changed by right-clicking the object in the [instrument viewer](Software-Overview) and selecting "Object Properties...".
+Obstacles are placed in instrument space by selecting "Geometry" -> "Add Pillar"/"Add Wall" from the main menu. An object with default properties will be placed. It can be moved by mouse drag-and-drop in the 3-d view. Properties like the radius in case of a pillar can be changed by right-clicking the object in the instrument view and selecting "Object Properties...".
 
 All objects in instrument space can be directly accessed using "Geometry" -> "Object Browser..." from the menu.
 
@@ -26,7 +26,7 @@ All objects in instrument space can be directly accessed using "Geometry" -> "Ob
 ## Calculating Paths
 Every time the geometry changes, for example if an obstacle is added or moved, the path mesh (road map) needs to be recalculated. This is done by clicking the blue "Update Path Mesh" button in the "Path Tracking" tool panel.
 
-Once a valid road map is available, the calculation of the optimal path from the start to the target positions is automatically done. It can be visualised in the [instrument viewer](Software-Overview) by clicking the play button in the "Path Tracker" panel.
+Once a valid road map is available, the calculation of the optimal path from the start to the target positions is automatically done. It can be visualised in the 3-d instrument view by clicking the play button in the "Path Tracker" panel.
 
 A plot of the angular configuration space comprising the allowed and forbidden positions as well as the road map and the calculated path can be accessed by selecting "Calculation" -> "Angular Configuration Space..." from the menu.
 
