@@ -48,3 +48,6 @@ Because *TAS-Paths* uses the still relatively new C++20 standard, there may be c
 - In case of *Boost* compilation errors, e.g. if *Boost's* auto_buffer.hpp complains that std::allocator<...>::pointer is missing (which was removed in C++20),
   get and compile the latest version directly [from its source](http://www.boost.org).
   This C++20 compatibility issue was solved [in early 2020](https://github.com/boostorg/signals2/commit/15fcf213563718d2378b6b83a1614680a4fa8cec).
+
+## Developer Documentation
+A developer manual documenting the API is available for locally built versions and can be accessed via "Help" -> "Developer Documentation..." from the main menu. Note that it is not included in release versions.
