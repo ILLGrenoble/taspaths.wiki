@@ -10,7 +10,7 @@
 - Clone the source repository: `git clone https://github.com/ILLGrenoble/taspaths`.
 - Go to the repository's root directory: `cd taspaths`.
 - Get the external dependencies: `./setup/get_libs.sh`.
-- Rebuild the latest versions of libraries with possible C++20 issues (see below): `./setup/rebuild_libs.sh`.
+- Rebuild the latest versions of external libraries with possible C++20 issues (see below): `./setup/rebuild_libs.sh`.
 - Get the external licenses (for a release package): `./setup/get_3rdparty_licenses.sh`.
 - Build *TAS-Paths* using: `./setup/release_build.sh`.
 - Optionally create a package on *Ubuntu* using:
@@ -25,7 +25,7 @@
 - Clone the source repository: `git clone https://github.com/ILLGrenoble/taspaths`.
 - Go to the repository's root directory: `cd taspaths`.
 - Get the external dependencies: `./setup/get_libs.sh`.
-- Rebuild the latest versions of libraries with possible C++20 issues (see below): `./setup/rebuild_libs.sh`.
+- Rebuild the latest versions of external libraries with possible C++20 issues (see below): `./setup/rebuild_libs.sh`.
 - Get the external licenses (for a release package): `./setup/get_3rdparty_licenses.sh`.
 - Build *TAS-Paths* using: `./setup/release_build.sh`.
 - Optionally create a package using `./setup/osx/mk.sh`.
@@ -36,7 +36,7 @@
 - Clone the source repository: `git clone https://code.ill.fr/scientific-software/takin/paths`.
 - Go to the repository's root directory: `cd paths`.
 - Get the external dependencies: `./setup/get_libs.sh`.
-- Rebuild the latest versions of libraries with possible C++20 issues (see below): `./setup/rebuild_libs.sh mingw`.
+- Rebuild the latest versions of external libraries with possible C++20 issues (see below): `./setup/rebuild_libs.sh mingw`.
 - Get the external licenses (for a release package): `./setup/get_3rdparty_licenses.sh`.
 - Build *TAS-Paths* using: `./setup/release_build.sh mingw`.
 - Optionally create an archive using `./setup/mingw/mk.sh`.
