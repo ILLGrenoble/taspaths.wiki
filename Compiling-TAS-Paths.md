@@ -16,7 +16,7 @@
 - Optionally create a package on *Ubuntu* using:
   - `./setup/deb/mk.sh jammy` for *Ubuntu 22.04 (Jammy)* or
   - `./setup/deb/mk.sh focal` for *Ubuntu 20.04 (Focal)*.
-- The application can be started via `./build/taspaths` or `./taspaths.sh` to explicitly use locally built external libraries.
+- The application can be started via `./build/taspaths`, or alternatively `./taspaths.sh` to explicitly use locally built external libraries.
 
 ## Building On *Mac*
 - Install the [*Homebrew*](https://brew.sh) package manager.
@@ -29,7 +29,7 @@
 - Get the external licenses (for a release package): `./setup/get_3rdparty_licenses.sh`.
 - Build *TAS-Paths* using: `./setup/release_build.sh`.
 - Optionally create a package using `./setup/osx/mk.sh`.
-- The application can be started via `./build/taspaths` or `./taspaths.sh` to explicitly use locally built external libraries.
+- The application can be started via `./build/taspaths`, or alternatively `./taspaths.sh` to explicitly use locally built external libraries.
 
 ## For *MinGW* using *Fedora* (experimental)
 - Install all required software for building: `sudo dnf install mingw64-gcc mingw64-gcc-c++ mingw64-boost mingw64-qt5-qtbase-devel mingw64-qt5-qtsvg mingw64-python3`.
