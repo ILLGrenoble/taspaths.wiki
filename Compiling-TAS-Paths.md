@@ -2,8 +2,8 @@
 
 ## Building On *GNU/Linux*
 - Install all required software for building (see [list of external dependencies](External-Dependencies)):
-  - On [*Ubuntu*](https://ubuntu.com): `sudo apt install git wget build-essential cmake libboost-all-dev qtbase5-dev libqt5svg5-dev libcgal-dev libqhull-dev libqcustomplot-dev swig libpython3-dev`.
-  - On [*Fedora*](https://getfedora.org): `sudo dnf install git wget gcc cmake boost-devel qt5-qtbase-devel qt5-qtsvg-devel CGAL-devel qhull-devel qcustomplot-qt5-devel swig python3-devel`.
+  - On [*Ubuntu*](https://ubuntu.com): `sudo apt install git wget build-essential cmake libboost-all-dev qtbase5-dev libqt5svg5-dev libcgal-dev libqhull-dev libqcustomplot-dev swig libpython3-dev doxygen`.
+  - On [*Fedora*](https://getfedora.org): `sudo dnf install git wget gcc cmake boost-devel qt5-qtbase-devel qt5-qtsvg-devel CGAL-devel qhull-devel qcustomplot-qt5-devel swig python3-devel doxygen`.
 - Only for *Ubuntu 20.04* or lower:
   - Install a C++20 compatible compiler: `sudo apt install gcc-10 g++-10`.
   - Set it as default compiler: `export CXX=g++-10`.
@@ -20,7 +20,7 @@
 
 ## Building On *Mac*
 - Install the [*Homebrew*](https://brew.sh) package manager.
-- Install all required software for building: `brew install git wget gcc cmake boost boost-python3 qt@5 cgal qhull swig python`.
+- Install all required software for building: `brew install git wget gcc cmake boost boost-python3 qt@5 cgal qhull swig python doxygen`.
 - Ensure that the correct version 5 of *Qt* is linked: `brew link --overwrite qt@5`.
 - Clone the source repository: `git clone https://github.com/ILLGrenoble/taspaths`.
 - Go to the repository's root directory: `cd taspaths`.
