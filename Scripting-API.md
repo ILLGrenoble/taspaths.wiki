@@ -1,9 +1,9 @@
 [Back to Contents](Home).
 
-*TAS-Paths* can be scripted using *Python* for which an overview of the API is given below.  
-Fully working examples scripts can be found [here](https://github.com/ILLGrenoble/taspaths/tree/master/script_tests).  
+*TAS-Paths* can be scripted using *Python*, for which an overview of the API is given below.  
+Fully working example scripts can be found [here](https://github.com/ILLGrenoble/taspaths/tree/master/script_tests).  
 
-Instructions on building the lower-level C++ API documentation are given [here](Compiling-TAS-Paths).
+Instructions on building the more detailed lower-level C++ API documentation are given [here](Compiling-TAS-Paths).
 
 
 ## Scripting API
@@ -45,7 +45,7 @@ Relevant methods of this class are:
 
 
 ### Class *PathsBuilder*
-The *PathsBuilder* class is responsible for calculating paths meshes (roadmaps) and paths.
+The *PathsBuilder* class is responsible for calculating paths meshes (road maps) and paths.
 Relevant methods of this class are:
   - *AddConsoleProgressHandler()*:  
     Shows progress messages on the console.
