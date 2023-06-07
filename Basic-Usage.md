@@ -25,6 +25,10 @@ Obstacles are placed in instrument space by selecting "Geometry" -> "Add Pillar"
 All objects in instrument space can be directly accessed using "Geometry" -> "Object Browser..." from the menu.
 
 
+## Setting User-Limits
+User limits to the instrument angles can be set by right-clicking on, for example, the monochromator drum, selecting "Object Properties..." and modifying the settings "outgoing angle lower/upper limit". These will be taken into account when calculating allowed instrument positions.
+
+
 ## Calculating Paths
 Every time the geometry changes, for example if an obstacle is added or moved, the path mesh (road map) needs to be recalculated. This is done by clicking the blue "Update Path Mesh" button in the "Path Tracking" tool panel.
 
