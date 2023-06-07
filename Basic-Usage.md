@@ -26,7 +26,7 @@ All objects in instrument space can be directly accessed using "Geometry" -> "Ob
 
 
 ## Setting User Limits
-User limits to the instrument angles can be set by right-clicking on, for example, the monochromator drum, selecting "Object Properties..." and modifying the settings "outgoing angle lower/upper limit". These will be taken into account when calculating allowed instrument positions.
+User limits for the instrument angles can be set by right-clicking on, for example, the monochromator drum, selecting "Object Properties..." and modifying the settings "outgoing angle lower/upper limit". These will be taken into account when calculating allowed instrument positions.
 
 
 ## Calculating Paths
