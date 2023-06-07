@@ -33,7 +33,7 @@
 
 ## For *MinGW* using *Fedora* (experimental)
 - Install all required software for building: `sudo dnf install mingw64-gcc mingw64-gcc-c++ mingw64-boost mingw64-qt5-qtbase-devel mingw64-qt5-qtsvg mingw64-python3`.
-- Clone the source repository: `git clone https://code.ill.fr/scientific-software/takin/paths`.
+- Clone the source repository: `git clone https://github.com/ILLGrenoble/taspaths`.
 - Go to the repository's root directory: `cd paths`.
 - Get the external dependencies: `./setup/get_libs.sh`.
 - Rebuild the latest versions of external libraries with possible C++20 issues (see below): `./setup/rebuild_libs.sh mingw`.
