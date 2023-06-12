@@ -30,3 +30,10 @@
 |Numpy       |https://numpy.org                          |https://github.com/numpy/numpy/blob/main/LICENSE.txt                      |
 |Scipy       |https://www.scipy.org                      |https://github.com/scipy/scipy/blob/master/LICENSE.txt                    |
 |Matplotlib  |https://matplotlib.org                     |https://github.com/matplotlib/matplotlib/blob/master/LICENSE/LICENSE      |
+
+
+## Dependencies for the Developer Documentation
+
+|Tool        |URL                                        |License URL                                                               |
+|------------|-------------------------------------------|--------------------------------------------------------------------------|
+|Doxygen     |https://www.doxygen.nl                     |https://github.com/doxygen/doxygen/blob/master/LICENSE                    |
