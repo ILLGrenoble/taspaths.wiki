@@ -12,7 +12,7 @@ lower-level C++ class in the [*TAS-Paths* core library](https://github.com/ILLGr
 
 
 ### Class *TasCalculator*
-The class *TasCalculator* calculates instrument angles from positions in reciprocal crystal space.
+The class *TasCalculator* calculates instrument angles from positions in reciprocal crystal space, it corresponds to [this C++ header](https://github.com/ILLGrenoble/taspaths/blob/master/src/core/TasCalculator.h).
 It possesses the following relevant methods:
   - *SetScatteringSenses(monochromator, sample, analyser)*:  
     Sets the angular senses of the monochromator, sample, or analyser to either counter-clockwise (True),
@@ -38,14 +38,14 @@ It possesses the following relevant methods:
 
 
 ### Class *InstrumentSpace*
-The class *InstrumentSpace* represents a triple-axis instrument and the obstacles in its space.
+The class *InstrumentSpace* represents a triple-axis instrument and the obstacles in its space, it corresponds to [this C++ header](https://github.com/ILLGrenoble/taspaths/blob/master/src/core/InstrumentSpace.h).
 Relevant methods of this class are:
   - *load(file_name, instrument_space)*:  
     This static method loads an instrument definition given by a file name into an instrument space object.
 
 
 ### Class *PathsBuilder*
-The *PathsBuilder* class is responsible for calculating paths meshes (road maps) and paths.
+The *PathsBuilder* class is responsible for calculating paths meshes (road maps) and paths, it corresponds to [this C++ header](https://github.com/ILLGrenoble/taspaths/blob/master/src/core/PathsBuilder.h).
 Relevant methods of this class are:
   - *AddConsoleProgressHandler()*:  
     Shows progress messages on the console.
