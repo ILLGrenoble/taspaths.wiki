@@ -13,7 +13,7 @@ lower-level C++ class in the [*TAS-Paths* core library](https://github.com/ILLGr
 
 ### Class *TasCalculator*
 The class *TasCalculator* calculates instrument angles from positions in reciprocal crystal space, it corresponds to [this C++ header](https://github.com/ILLGrenoble/taspaths/blob/master/src/core/TasCalculator.h).
-It possesses the following relevant methods:
+Relevant methods of this class are:
   - *SetScatteringSenses(monochromator, sample, analyser)*:  
     Sets the angular senses of the monochromator, sample, or analyser to either counter-clockwise (True),
     or clockwise (False).
