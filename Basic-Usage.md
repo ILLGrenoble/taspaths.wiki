@@ -19,6 +19,10 @@ The start and the target instrument positions can either be set up using crystal
 The start position is always identical to the current instrument position. The target position can be set by clicking "Set Current Angles as Target" (when directly using the angles) or by clicking "Set as Target Angles" when using crystal coordinates.
 
 
+## Adding and Editing Instruments
+At the moment instrument definitions (e.g. axis lengths) can only be changed by editing the corresponding XML configuration file. The possibility to edit or add instruments more conveniently via the GUI is foreseen for a future version.
+
+
 ## Adding and Editing Obstacles
 Obstacles are placed in instrument space by selecting "Geometry" -> "Add Pillar"/"Add Wall" from the main menu. An object with default properties will be placed. It can be moved by mouse drag-and-drop in the 3-d view. Properties like the radius in case of a pillar can be changed by right-clicking the object in the instrument view and selecting "Object Properties...".
 
